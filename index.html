@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warsztaty diagnostyczne dla firm, którym spadła sprzedaż | Ewelina Chudy</title>
+<meta name="description" content="Warsztat badawczy: sprawdzamy, gdzie dokładnie leży przyczyna spadku sprzedaży. Cena od 3 000 zł.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--ink:#14203a;--navy:#0e1c3d;--muted:#566178;--accent:#e5238a;--accent-d:#c21a73;--soft:#f3f6fb;--pink-soft:#fde8f3;--card:#fff;--line:#e4e8f0;--r:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:18px;color:var(--ink);background:var(--bg);line-height:1.72;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body.lock{overflow:hidden}
+h1,h2,h3{color:var(--navy);font-family:'Montserrat',sans-serif;font-weight:800;letter-spacing:-.02em}
+h3{letter-spacing:-.01em}
+::selection{background:var(--pink-soft);color:var(--navy)}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.12;margin:.2em 0 .4em}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin:0 0 .8em;line-height:1.2}
+section h2::before{content:"";display:block;width:36px;height:3px;border-radius:3px;background:var(--accent);margin-bottom:18px;opacity:.85}
+h3{font-size:1.25rem;margin:.2em 0 .5em}
+p{margin:0 0 1em}
+section{padding:96px 24px}.wrap{max-width:1120px;margin:auto}
+.alt{background:var(--soft)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;padding:14px 24px;gap:20px}
+.logo{font-weight:800;color:var(--navy);text-decoration:none;font-size:1.3rem;white-space:nowrap}.logo span{font-weight:400}.logo::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-left:4px;vertical-align:middle}
+nav{display:flex;flex-wrap:nowrap;gap:22px;align-items:center;white-space:nowrap}
+nav a:not(.btn){position:relative;color:var(--navy);text-decoration:none;font-size:.88rem;font-weight:600;transition:color .2s}nav a:not(.btn):hover{color:var(--accent)}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}nav a:not(.btn):hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:12px 30px;background:var(--accent);color:#fff!important;border-radius:8px;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font:700 1rem 'Montserrat',sans-serif;letter-spacing:.01em;transition:.2s}
+.btn:hover{background:var(--accent-d);border-color:var(--accent-d);box-shadow:0 6px 18px rgba(229,35,138,.22)}
+.btn.nav-btn{min-height:44px;padding:8px 20px;font-size:.88rem;white-space:nowrap}
+.btn.full{width:100%}
+.link{display:inline-block;margin-top:auto;padding-top:6px;color:var(--accent);font-weight:700;text-decoration:none;font-size:.98rem;font-family:'Montserrat',sans-serif;background:none;border:0;cursor:pointer;font-family:inherit;text-align:left}
+.link:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{position:relative;overflow:hidden;padding:110px 24px 90px;background:linear-gradient(180deg,var(--pink-soft) 0,#fff 100%)}
+.hero .wrap{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;top:40px;right:6%;width:220px;height:220px;background-image:radial-gradient(rgba(229,35,138,.22) 1.6px,transparent 1.6px);background-size:18px 18px;-webkit-mask-image:radial-gradient(circle,#000 40%,transparent 72%);mask-image:radial-gradient(circle,#000 40%,transparent 72%);pointer-events:none}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border:1px solid rgba(229,35,138,.16);border-radius:50%;box-shadow:0 0 0 46px rgba(229,35,138,.035);pointer-events:none}
+.hero p.lead{font-size:1.25rem;color:var(--muted);max-width:700px}
+.price-badge{display:inline-block;background:#fff;box-shadow:0 4px 18px rgba(14,28,61,.05);border:1px solid var(--line);border-left:5px solid var(--accent);padding:16px 22px;margin:20px 0 28px;border-radius:10px;font-weight:500}
+.price-badge b{font-size:1.5rem;color:var(--accent)}
+.grid{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));align-items:stretch}
+.card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:32px;box-shadow:0 4px 18px rgba(14,28,61,.06);display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.grid .card::before{content:"";position:absolute;top:0;left:32px;width:40px;height:3px;border-radius:0 0 3px 3px;background:var(--accent);opacity:.75;transition:width .3s}
+.grid .card:hover::before{width:72px}
+.card h3{color:var(--accent)}
+.card p{color:var(--muted)}
+.card.clickable{cursor:pointer;transition:.2s}
+.card.clickable:hover{box-shadow:0 8px 28px rgba(14,28,61,.12);transform:translateY(-2px)}
+.badge{display:inline-block;align-self:flex-start;background:var(--pink-soft);color:var(--accent);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+.stat{font-family:'Montserrat',sans-serif;letter-spacing:-.02em;font-size:3rem;font-weight:800;color:var(--accent);line-height:1;margin-bottom:6px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:18px;grid-template-columns:repeat(5,1fr)}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;box-shadow:0 4px 18px rgba(14,28,61,.06);font-size:.95rem;line-height:1.6}
+.steps li b{display:block;color:var(--navy);font-family:'Montserrat',sans-serif;margin-bottom:4px}
+.steps li:before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;background:var(--accent);color:#fff;border-radius:50%;margin-bottom:12px;font:700 1rem 'Montserrat',sans-serif;box-shadow:0 0 0 5px var(--pink-soft)}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:43px;left:66px;right:20px;border-top:1px dashed rgba(229,35,138,.3)}
+.about{display:grid;gap:40px;grid-template-columns:1.15fr .85fr;align-items:start}
+.about p{color:var(--muted)}
+.facts{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:var(--r);padding:32px}
+.facts::after{content:"";position:absolute;top:-70px;right:-70px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(255,138,196,.22);box-shadow:0 0 0 28px rgba(255,138,196,.04);pointer-events:none}
+.facts h3{color:#fff;margin-top:0}
+.facts dl{margin:0}.facts dt{font-weight:700;color:#ff8ac4;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-top:16px}
+.facts dd:last-child{border-bottom:0;padding-bottom:0}
+.facts dd{margin:2px 0 0;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08);color:#e3e8f3;font-size:.98rem;line-height:1.55}
+.twocol{display:grid;gap:44px;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:start}
+.calc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:36px;box-shadow:0 4px 24px rgba(14,28,61,.08)}
+.side p{color:var(--muted)}
+.side ul{padding:0;margin:0 0 1em;list-style:none}
+.side li{padding:10px 0 10px 30px;position:relative;color:var(--ink);border-bottom:1px solid var(--line);font-size:.98rem}
+.side li:before{content:"";position:absolute;left:3px;top:18px;width:14px;height:14px;border-radius:50%;background:var(--pink-soft);box-shadow:inset 0 0 0 4px var(--accent)}
+label{display:block;font-weight:600;margin:18px 0 8px;font-size:1rem;color:var(--navy)}
+.calc label:first-child{margin-top:0}
+select,input,textarea{transition:border-color .2s,box-shadow .2s;width:100%;padding:14px 16px;border:1px solid #cfd6e2;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:var(--ink)}
+select:focus,input:not([type=range]):focus,textarea:focus{outline:0;border-color:var(--accent);box-shadow:0 0 0 3px rgba(229,35,138,.12)}
+input[type=range]{padding:0;accent-color:var(--accent)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.result{margin:24px 0;padding:20px;border:1px dashed rgba(229,35,138,.3);background:var(--pink-soft);border-radius:12px;font-size:1.05rem}
+.result b{font-family:'Montserrat',sans-serif;letter-spacing:-.02em;font-size:2rem;color:var(--accent)}
+.small{font-size:.9rem;color:var(--muted)}
+.picker{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 32px;box-shadow:0 4px 18px rgba(14,28,61,.06);margin-bottom:26px}
+.picker label{margin-top:0}
+.picker select{font-size:1.05rem;font-weight:600;padding:16px 18px;border:2px solid var(--accent);color:var(--navy);cursor:pointer}
+.topic-art{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:40px;box-shadow:0 4px 24px rgba(14,28,61,.08);display:none}
+.topic-art.show{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.topic-art .meta{font-size:.82rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.topic-art h3{color:var(--navy);font-size:1.5rem;margin:.3em 0 .6em}
+.topic-art h4{color:var(--navy);margin:1.4em 0 .4em;font-size:1.05rem}
+.topic-art p,.topic-art li{color:var(--muted)}
+.topic-art ul{padding-left:22px;margin:0 0 1em}
+.topic-empty{border:2px dashed var(--line);border-radius:var(--r);padding:36px;text-align:center;color:var(--muted)}
+.topic-cta{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 26px;margin-bottom:14px;box-shadow:0 2px 10px rgba(14,28,61,.05);transition:border-color .2s}
+details[open]{border-color:rgba(229,35,138,.35)}
+summary{cursor:pointer;font-family:'Montserrat',sans-serif;font-weight:700;color:var(--navy);font-size:1.05rem;list-style:none;position:relative;padding-right:36px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--pink-soft);color:var(--accent);font-weight:600;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{margin:12px 0 0;color:var(--muted)}
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin:20px 0}
+.slot{transition:border-color .2s,background .2s;min-height:50px;display:grid;place-items:center;border:2px solid var(--line);border-radius:10px;background:#fff;cursor:pointer;font-weight:600;font-size:.95rem}
+.slot:hover{border-color:var(--accent)}.slot.sel{background:var(--accent);color:#fff;border-color:var(--accent)}
+.slot.taken{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.two{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:start}
+footer{position:relative;background:var(--navy);color:#d5dbe8;padding:44px 24px;font-size:.95rem}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,transparent,var(--accent) 30%,var(--accent) 70%,transparent);opacity:.6}
+footer a{color:#fff}.social{display:flex;gap:18px;margin-top:10px}
+.msg{display:none;margin-top:16px;padding:14px;background:#e6f3e6;border-radius:10px}
+.modal{position:fixed;inset:0;background:rgba(14,28,61,.65);display:none;align-items:flex-start;justify-content:center;padding:40px 16px;overflow-y:auto;z-index:100}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--r);max-width:760px;width:100%;padding:44px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal-box h2{font-size:clamp(1.5rem,3vw,2rem)}
+.modal-box h3{color:var(--navy);margin-top:1.4em}
+.modal-box p,.modal-box li{color:var(--muted)}
+.modal-box ul{padding-left:22px}
+.modal-box .meta{font-size:.85rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.modal-box .note{background:var(--soft);border-left:4px solid var(--accent);padding:14px 18px;border-radius:8px;font-size:.92rem;margin-top:1.4em}
+.close{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:var(--soft);color:var(--navy);font-size:1.5rem;cursor:pointer;line-height:1}
+.close:hover{background:var(--accent);color:#fff}
+@media(max-width:1040px){nav a.hide-m{display:none}.steps{grid-template-columns:repeat(3,1fr)}.steps li::after{display:none}}
+@media(max-width:900px){.about,.twocol{grid-template-columns:1fr}}
+@media(max-width:760px){.hero::before{width:140px;height:140px;right:-10px;top:20px}.hero::after{display:none}section{padding:64px 20px}.steps{grid-template-columns:1fr 1fr}.row2{grid-template-columns:1fr}.btn.nav-btn{width:auto}.modal-box,.topic-art{padding:28px 22px}.picker{padding:22px}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+.hl{position:relative;white-space:nowrap;background:linear-gradient(transparent 62%,rgba(229,35,138,.16) 62%,rgba(229,35,138,.16) 92%,transparent 92%);padding:0 .06em;border-radius:2px}
+.alt{position:relative;overflow:hidden}
+.alt>.wrap{position:relative;z-index:1}
+.alt::before{content:"";position:absolute;top:-140px;left:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(229,35,138,.07),transparent 68%);pointer-events:none}
+.alt::after{content:"";position:absolute;bottom:28px;right:28px;width:120px;height:120px;background-image:radial-gradient(rgba(14,28,61,.13) 1.3px,transparent 1.3px);background-size:16px 16px;-webkit-mask-image:linear-gradient(135deg,transparent 10%,#000 90%);mask-image:linear-gradient(135deg,transparent 10%,#000 90%);pointer-events:none}
+section:not(.alt):not(.hero){position:relative;overflow:hidden}
+section:not(.alt):not(.hero)>.wrap{position:relative;z-index:1}
+section:not(.alt):not(.hero)::before{content:"";position:absolute;top:60px;right:-180px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(229,35,138,.05),transparent 68%);pointer-events:none}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--pink-soft),#fff);color:var(--accent);margin-bottom:16px;box-shadow:inset 0 0 0 1px rgba(229,35,138,.12);transition:transform .3s}
+.ico svg{width:24px;height:24px}
+.card:hover .ico{transform:rotate(-6deg) scale(1.05)}
+.card{background:linear-gradient(180deg,#fff 70%,rgba(253,232,243,.25))}
+.grid .card:hover{box-shadow:0 12px 32px rgba(14,28,61,.09);transform:translateY(-3px)}
+.topic-empty .ico{margin:0 auto 12px}
+.topic-empty{background:rgba(255,255,255,.6)}
+.quote{position:relative;margin:24px 0 20px;padding:18px 22px 18px 54px;background:#fff;border-radius:var(--r);border:1px solid var(--line);font-family:'Montserrat',sans-serif;font-weight:600;color:var(--navy);font-size:1.05rem;line-height:1.5;box-shadow:0 4px 18px rgba(14,28,61,.05)}
+.quote::before{content:"\201C";position:absolute;left:16px;top:4px;font:800 3rem/1 'Montserrat',sans-serif;color:var(--accent);opacity:.45}
+.facts{box-shadow:0 14px 36px rgba(14,28,61,.18)}
+.facts::before{content:"";position:absolute;bottom:18px;right:18px;width:90px;height:90px;background-image:radial-gradient(rgba(255,138,196,.25) 1.2px,transparent 1.2px);background-size:14px 14px;pointer-events:none}
+.facts>*{position:relative;z-index:1}
+.calc,.picker,.topic-art{position:relative;overflow:hidden}
+.calc::before,.topic-art::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),rgba(229,35,138,.25))}
+.steps li{transition:transform .25s,box-shadow .25s}
+.steps li:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(14,28,61,.09)}
+.price-badge{border-radius:12px}
+.modal-box::before{content:"";position:absolute;top:0;left:44px;width:60px;height:4px;border-radius:0 0 4px 4px;background:var(--accent)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:760px){.alt::after{display:none}.alt::before{width:280px;height:280px}}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 .78rem/1 'Montserrat',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+.eyebrow::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--accent)}
+.eyebrow+h2::before{display:none}
+.hero .eyebrow{background:#fff;padding:9px 14px;border-radius:999px;box-shadow:0 2px 10px rgba(229,35,138,.1)}
+.hero .eyebrow::before{width:8px;height:8px;border-radius:50%;box-shadow:0 0 0 4px var(--pink-soft)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+.hero p.lead{font-size:1.3rem;line-height:1.6}
+.hero p.lead strong{color:var(--navy);font-weight:600}
+.price-badge{display:inline-flex;flex-direction:column;gap:2px;line-height:1.35}
+.price-badge span{font-size:.92rem;color:var(--muted)}
+.price-badge b{font:800 1.9rem/1.15 'Montserrat',sans-serif;letter-spacing:-.02em}
+.hero-art{position:relative;padding:20px 10px 34px}
+.ha-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;box-shadow:0 24px 60px rgba(14,28,61,.12);transform:rotate(1.5deg)}
+.ha-top{display:flex;align-items:center;gap:6px;margin-bottom:10px}
+.ha-dot{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.ha-dot:first-child{background:var(--accent);opacity:.6}
+.ha-lbl{margin-left:auto;font:600 .72rem 'Montserrat',sans-serif;color:var(--muted);letter-spacing:.04em}
+.ha-chart{width:100%;height:auto;display:block}
+.ha-line,.ha-line2{stroke-dasharray:400;stroke-dashoffset:400;animation:draw 1.6s .3s ease forwards}
+.ha-line2{stroke-dasharray:5 6;stroke-dashoffset:0;opacity:0;animation:fadein .8s 1.7s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fadein{to{opacity:1}}
+.ha-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.ha-stats div{background:var(--soft);border-radius:12px;padding:10px 12px}
+.ha-stats b{display:block;font:800 1.35rem/1.1 'Montserrat',sans-serif;color:var(--navy)}
+.ha-stats div:last-child b{color:var(--accent)}
+.ha-stats span{font-size:.78rem;color:var(--muted)}
+.ha-pill{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px 8px 8px;font:700 .82rem 'Montserrat',sans-serif;color:var(--navy);box-shadow:0 10px 26px rgba(14,28,61,.1);animation:float 6s ease-in-out infinite}
+.ha-ck{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#fff;font-size:.7rem}
+.ha-p1{top:0;left:-18px}
+.ha-p2{bottom:6px;right:-6px;animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.statement{font:800 clamp(1.5rem,3vw,2rem)/1.25 'Montserrat',sans-serif;color:var(--navy);letter-spacing:-.02em;margin:-.2em 0 .5em}
+.prose p.first{font-size:1.2rem;line-height:1.65;color:var(--ink)}
+.prose p.first::first-letter{float:left;font:800 3.4rem/.9 'Montserrat',sans-serif;color:var(--accent);margin:6px 10px 0 0}
+.prose .mark{color:var(--navy);font-weight:600;background:linear-gradient(transparent 65%,rgba(229,35,138,.12) 65%)}
+.num{color:var(--accent);font-weight:700}
+.card h3{font-size:1.3rem;line-height:1.3}
+.stat{font-size:3.6rem;background:linear-gradient(135deg,var(--accent),var(--accent-d));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.steps li{padding-top:28px;overflow:hidden}
+.steps li b{font-size:1.02rem}
+.steps li>b::after{content:"";display:block;width:22px;height:2px;margin-top:8px;background:var(--pink-soft)}
+.facts dd{font-size:1.02rem}
+summary{font-size:1.1rem}
+details p{font-size:1.02rem}
+footer b{font:800 1.15rem 'Montserrat',sans-serif;color:#fff;letter-spacing:.01em}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{max-width:420px;width:100%;margin:10px auto 0}}
+@media(max-width:480px){.ha-p1{left:0}.ha-p2{right:0}.prose p.first::first-letter{font-size:2.8rem}}
+@media(prefers-reduced-motion:reduce){.ha-line{animation:none;stroke-dashoffset:0}.ha-line2{animation:none;opacity:1}.ha-pill{animation:none}}
+</style>
+</head>
+<body>
+
+<header><div class="nav">
+<a class="logo" href="#top">CHUDY<span>EWELINA</span></a>
+<nav>
+<a class="hide-m" href="#warsztat">Warsztat</a>
+<a class="hide-m" href="#oferta">Oferta</a>
+<a class="hide-m" href="#cennik">Cena</a>
+<a class="hide-m" href="#case">Co zyskali inni</a>
+<a class="hide-m" href="#wiedza">Tematy</a>
+<a class="hide-m" href="https://chudyewelina.pl/o-mnie/" target="_blank" rel="noopener">O mnie</a>
+<a class="btn nav-btn" href="#rezerwacja">Umów rozmowę</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid"><div>
+<span class="eyebrow">Warsztaty diagnostyczne dla firm</span>
+<h1>Sprzedaż spadła?<br>Warsztat pokaże, <span class="hl">gdzie dokładnie</span> jest przyczyna.</h1>
+<p class="lead">Warsztat badawczy z Twoim zespołem marketingu, sprzedaży i produktu. Dostajesz wyniki badań i dobrane instrumenty naprawcze, <strong>a nie gotową kampanię.</strong></p>
+<div class="price-badge"><span>Przykład: grupa 10 osób, 1 dzień roboczy, 5 h warsztatu</span><b>od 3 000 zł</b></div><br>
+<a class="btn" href="#rezerwacja">Umów bezpłatną rozmowę</a>
+<p class="small" style="margin-top:20px">Kontakt: <a href="mailto:kontakt@chudyewelina.pl">kontakt@chudyewelina.pl</a> (adres przykładowy – podmień na właściwy)</p>
+</div>
+<div class="hero-art" aria-hidden="true">
+<div class="ha-card">
+<div class="ha-top"><span class="ha-dot"></span><span class="ha-dot"></span><span class="ha-dot"></span><span class="ha-lbl">Sprzedaż · 3 kwartały</span></div>
+<svg viewBox="0 0 300 150" class="ha-chart"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e5238a" stop-opacity=".18"/><stop offset="1" stop-color="#e5238a" stop-opacity="0"/></linearGradient></defs>
+<g stroke="#e4e8f0" stroke-width="1"><line x1="0" y1="30" x2="300" y2="30"/><line x1="0" y1="75" x2="300" y2="75"/><line x1="0" y1="120" x2="300" y2="120"/></g>
+<path d="M0 34 C40 30 70 48 100 62 S160 104 190 112 L190 150 L0 150Z" fill="url(#hg)"/>
+<path class="ha-line" d="M0 34 C40 30 70 48 100 62 S160 104 190 112" fill="none" stroke="#0e1c3d" stroke-width="2.5" stroke-linecap="round"/>
+<path class="ha-line2" d="M190 112 C220 100 250 70 296 40" fill="none" stroke="#e5238a" stroke-width="2.5" stroke-dasharray="5 6" stroke-linecap="round"/>
+<circle cx="190" cy="112" r="12" fill="#e5238a" opacity=".15"/><circle cx="190" cy="112" r="5" fill="#e5238a"/></svg>
+<div class="ha-stats"><div><b>−25%</b><span>spadek sprzedaży</span></div><div><b>?</b><span>przyczyna</span></div></div>
+</div>
+<div class="ha-pill ha-p1"><span class="ha-ck">✓</span> Diagnoza</div>
+<div class="ha-pill ha-p2"><span class="ha-ck">✓</span> Plan naprawczy</div>
+</div>
+</div></section>
+
+<section class="alt" id="problem"><div class="wrap">
+<span class="eyebrow">Problem</span>
+<h2>Czy to brzmi znajomo?</h2>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M16 5.5a3 3 0 0 1 0 5.6M18 14.4c1.6.7 2.6 2.4 3 4.6"/></svg></span><h3>Brak nowych klientów</h3><p>Kampanie nie przynoszą nowych zapytań, a marka nie rośnie poza dotychczasowy krąg odbiorców.</p></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M10 16l-4-4 4-4M6 12h10"/></svg></span><h3>Klienci odchodzą</h3><p>Dotychczasowi klienci wracają rzadziej albo przestają kupować.</p></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6 6 4-4 8 8"/><path d="M15 16h6v-6"/></svg></span><h3>Mniejsze zamówienia</h3><p>Sprzedaż spadła, na przykład <b class="num">o 25%</b> w ciągu trzech kwartałów, i nie wiadomo dlaczego.</p></div>
+</div>
+</div></section>
+
+<section id="warsztat"><div class="wrap">
+<span class="eyebrow">Metoda</span>
+<h2>Na czym polega nasz warsztat</h2>
+<div class="about">
+<div class="prose">
+<p class="first">To nie jest klasyczne szkolenie z gotową prezentacją, ani kampania, którą dostajesz „z pudełka”. Warsztat to wspólna, uporządkowana praca nad realnym problemem Twojej firmy: spadkiem sprzedaży, odchodzącymi klientami albo brakiem nowych zamówień.</p>
+<p>Pracujemy z ludźmi, którzy znają firmę od środka: z działami marketingu, sprzedaży i produktu. Przeprowadzamy z nimi badanie, zestawiamy wyniki i na ich podstawie wskazujemy, gdzie dokładnie leży przyczyna. Dopiero potem dobieramy konkretne instrumenty poprawy, które pasują do Twojej sytuacji.</p>
+<p><strong class="mark">Dzięki temu zamiast zgadywać, co poszło nie tak, wiesz to z danych i rozmów.</strong> Zespół wychodzi z warsztatu z jasnym obrazem problemu i planem działania, a Ty z raportem, do którego możesz wracać.</p>
+</div>
+<div class="facts">
+<h3>Warsztat w skrócie</h3>
+<dl>
+<dt>Dla kogo</dt><dd>Właściciele i osoby decyzyjne w firmach, którym spadła sprzedaż.</dd>
+<dt>Kto uczestniczy</dt><dd>Zespoły marketingu, sprzedaży i produktu.</dd>
+<dt>Jak długo</dt><dd>Np. 1 dzień roboczy i 5 godzin pracy z grupą 10 osób. Czas i skład dopasowujemy do firmy.</dd>
+<dt>Co zostaje</dt><dd>Wyniki badań, wskazanie przyczyny problemu, dobrane instrumenty poprawy i możliwość dalszej współpracy.</dd>
+</dl>
+</div>
+</div>
+</div></section>
+
+<section class="alt" id="przebieg"><div class="wrap">
+<span class="eyebrow">Przebieg w 5 krokach</span>
+<h2>Jak wygląda warsztat</h2>
+<ol class="steps">
+<li><b>Rozmowa wstępna</b>Krótka, bezpłatna. Ustalamy, czy warsztat pasuje do Twojej branży.</li>
+<li><b>Badanie</b>Praca z działami marketingu, sprzedaży i produktu.</li>
+<li><b>Analiza wyników</b>Wskazujemy, gdzie dokładnie leży problem.</li>
+<li><b>Dobór instrumentów</b>Konkretne działania naprawcze dopasowane do firmy.</li>
+<li><b>Raport i wsparcie</b>Wyniki badań oraz możliwość kontynuacji współpracy.</li>
+</ol>
+</div></section>
+
+<section id="oferta"><div class="wrap">
+<span class="eyebrow">Oferta</span>
+<h2>Nasza oferta</h2>
+<p class="statement">Najpierw diagnoza, <span class="hl">potem kampania.</span></p>
+<p style="max-width:760px;color:var(--muted);font-size:1.08rem">Agencje od razu proponują gotowe działania. My wspólnie z Twoim zespołem badamy problem i dobieramy odpowiednie instrumenty.</p>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/><path d="M8.5 11h5M11 8.5v5"/></svg></span><h3>Warsztat diagnostyczny sprzedaży</h3><p>Badanie z działami marketingu, sprzedaży i produktu. Analiza wyników i wskazanie przyczyny spadku.</p><a class="link" href="#cennik" data-pick="diagnoza">Wyceń ten warsztat →</a></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.9L19 9.7l-4.2 3 1.4 5.3L12 15l-4.2 3 1.4-5.3L5 9.7l5.2-1.8z"/></svg></span><h3>Warsztat marki i social mediów</h3><p>Plan rozwoju marki, komunikacji i współprac, np. z rozpoznawalnymi partnerami branżowymi.</p><a class="link" href="#cennik" data-pick="marka">Wyceń ten warsztat →</a></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.8v2.4M12 18.8v2.4M4.2 7.5l2 1.2M17.8 15.3l2 1.2M4.2 16.5l2-1.2M17.8 8.7l2-1.2"/><circle cx="12" cy="12" r="7"/></svg></span><h3>Warsztat procesów i obsługi klienta</h3><p>Dla firm, które wyrosły ze swoich procesów, i dla tych, w których klienci nie wracają.</p><a class="link" href="#cennik" data-pick="procesy">Wyceń ten warsztat →</a></div>
+</div>
+</div></section>
+
+<section class="alt" id="cennik"><div class="wrap">
+<span class="eyebrow">Cena</span>
+<h2>Kalkulator ceny orientacyjnej</h2>
+<div class="twocol">
+<div class="calc">
+<label for="typ">Rodzaj warsztatu</label>
+<select id="typ">
+<option value="diagnoza">Diagnostyczny sprzedaży</option>
+<option value="marka">Marki i social mediów</option>
+<option value="procesy">Procesów i obsługi klienta</option>
+</select>
+<div class="row2">
+<div><label for="dni">Liczba dni</label>
+<select id="dni"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<div><label for="godz">Godzin dziennie</label>
+<select id="godz"><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></div>
+</div>
+<label for="osoby">Liczba osób: <span id="osobyV">10</span></label>
+<input type="range" id="osoby" min="4" max="30" value="10">
+<div class="result">Cena orientacyjna: <b id="cena">3 000 zł</b><br><span class="small" id="podsum"></span><br><span class="small">Widełki: <span id="widelki"></span>. Ostateczna wycena po rozmowie.</span></div>
+<a class="btn full" href="#rezerwacja" id="toBook">Umów rozmowę z tą wyceną</a>
+</div>
+<div class="side">
+<h3 style="color:var(--navy);margin-top:0">Od czego zależy cena</h3>
+<p>Wycena jest orientacyjna i zależy od wielkości grupy, czasu pracy i zakresu badań. Im więcej osób i godzin, tym dokładniejszy obraz problemu i więcej czasu na dobór rozwiązań.</p>
+<ul>
+<li>Przygotowanie warsztatu pod Twoją branżę i problem</li>
+<li>Badanie z działami marketingu, sprzedaży i produktu</li>
+<li>Analiza wyników i wskazanie przyczyny</li>
+<li>Dobór instrumentów poprawy i raport</li>
+</ul>
+<p class="small">Punkt odniesienia: grupa 10 osób, 1 dzień roboczy i 5 h warsztatu to koszt od 3 000 zł. Stawki w kalkulatorze są przykładowe.</p>
+</div>
+</div>
+</div></section>
+
+<section id="case"><div class="wrap">
+<span class="eyebrow">Efekty</span>
+<h2>Komu i jak pomogliśmy</h2>
+<div class="grid">
+<div class="card"><div class="stat">+12%</div><h3>sprzedaży odnowień</h3><p>Rozmowy z klientami pokazały prawdziwe przyczyny rezygnacji. Prosta zmiana w komunikacji przełożyła się na 12% wzrost sprzedaży odnowień.</p><a class="link" href="https://chudyewelina.pl/case-study/jak-pokazalismy-zespolom-ich-wplyw-na-doswiadczenie-klienta/" target="_blank" rel="noopener">Czytaj case study →</a></div>
+<div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><h3>Rozproszone opinie klientów</h3><p>Opinie klientów, które wcześniej były rozproszone, zaczęły wspierać decyzje biznesowe w firmie.</p><a class="link" href="https://chudyewelina.pl/co-zyskali-inni/" target="_blank" rel="noopener">Zobacz efekty współpracy →</a></div>
+<div class="card clickable" data-open="art-kosmetyki" tabindex="0" role="button" aria-label="Otwórz artykuł: Producent kosmetyków do włosów">
+<span class="badge">Warsztat diagnostyczny</span>
+<h3>Producent kosmetyków do włosów</h3>
+<p><b>Problem:</b> spadek sprzedaży o 25% w trzy kwartały, brak nowych klientów i coraz mniejsze zamówienia.<br><b>Warsztat:</b> badanie z marketingiem, sprzedażą i produktem oraz wskazanie, gdzie leży przyczyna.</p>
+<span class="link">Przeczytaj artykuł →</span>
+</div>
+</div>
+</div></section>
+
+<section class="alt" id="wiedza"><div class="wrap">
+<span class="eyebrow">Wiedza</span>
+<h2>Jaki problem chcesz omówić na warsztacie?</h2>
+<div class="picker">
+<label for="temat">Wybierz temat, a pokażemy artykuł i to, jak wygląda praca nad nim</label>
+<select id="temat">
+<option value="">Wybierz temat problemu…</option>
+<option value="spadek">Spada sprzedaż, nie wiem dlaczego</option>
+<option value="odchodza">Klienci odchodzą lub rzadziej wracają</option>
+<option value="nowi">Brakuje nowych klientów</option>
+<option value="marka">Marka jest mało widoczna</option>
+<option value="procesy">Firma wyrosła ze swoich procesów</option>
+<option value="wspolprace">Chcę nowych współprac i partnerów</option>
+</select>
+</div>
+<div class="topic-empty" id="topicEmpty"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg></span>Po wybraniu tematu pojawi się tutaj artykuł powiązany z problemem.</div>
+<article class="topic-art" id="topicArt" aria-live="polite"></article>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<span class="eyebrow">FAQ</span>
+<h2>Najczęstsze obawy</h2>
+<details><summary>Czy to zadziała w mojej branży?</summary><p>Pokazujemy case studies z podobnych branż, a na bezpłatnej rozmowie sprawdzamy, czy warsztat ma sens w Twojej sytuacji.</p></details>
+<details><summary>Czy cena nie jest za wysoka?</summary><p>Cena orientacyjna jest widoczna od razu w kalkulatorze. Płacisz za badanie i analizę, które pomagają rozwiązywać problem także w przyszłości.</p></details>
+<details><summary>Co dostanę po warsztacie?</summary><p>Wyniki badań, wskazanie przyczyny problemu oraz dobrane instrumenty poprawy. Możesz też kontynuować współpracę.</p></details>
+<details><summary>Czym się różnicie od agencji marketingowej?</summary><p>Agencja zwykle proponuje gotową kampanię. My najpierw wspólnie badamy, gdzie jest problem.</p></details>
+</div></section>
+
+<section class="alt" id="ekspertka"><div class="wrap two">
+<div><span class="eyebrow">Ekspertka</span>
+<h2>Poznaj ekspertkę</h2><p style="color:var(--muted)">Od niemal 20 lat Ewelina Chudy pracuje tam, gdzie spotykają się produkt, klient i biznes. Prowadzi projekty, warsztaty i szkolenia dla firm.</p>
+<blockquote class="quote">Najpierw zrozumieć problem, dopiero potem go rozwiązywać.</blockquote>
+<a class="link" href="https://chudyewelina.pl/o-mnie/" target="_blank" rel="noopener">Czytaj więcej o mnie →</a></div>
+<div class="card"><h3>Social media</h3><p>Śledź wiedzę i inspiracje:</p><p><a href="https://www.linkedin.com/in/ewelinachudy" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></p><p class="small">Podmień linki Instagram i Facebook na właściwe profile.</p></div>
+</div></section>
+
+<section id="rezerwacja"><div class="wrap two">
+<div>
+<span class="eyebrow">Kontakt</span>
+<h2>Zarezerwuj <span class="hl">bezpłatną</span> rozmowę</h2>
+<p>Wybierz dzień i godzinę (20 minut). Terminy poniżej są przykładowe.</p>
+<label for="dzien">Dzień</label><select id="dzien"></select>
+<div class="cal" id="cal"></div>
+</div>
+<form id="form" class="card">
+<h3>Twoje dane</h3>
+<label for="imie">Imię i nazwisko</label><input id="imie" required>
+<label for="email">E-mail</label><input id="email" type="email" required>
+<label for="tel">Telefon (opcjonalnie)</label><input id="tel" type="tel">
+<label for="opis">Krótko o problemie</label><textarea id="opis" rows="3"></textarea>
+<p class="small" id="wybor" style="margin-top:14px">Nie wybrano terminu.</p>
+<button class="btn full" type="submit">Zarezerwuj termin</button>
+<div class="msg" id="msg">Dziękujemy! Otworzyła się wiadomość e-mail z Twoją rezerwacją. Wyślij ją, aby potwierdzić termin.</div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<b>CHUDYEWELINA – warsztaty dla firm</b><br>
+<a href="mailto:kontakt@chudyewelina.pl">kontakt@chudyewelina.pl</a> · <a href="https://chudyewelina.pl/o-mnie/">O mnie</a>
+<div class="social"><a href="https://www.linkedin.com/in/ewelinachudy" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></div>
+<p>© <span id="rok"></span> Wszelkie prawa zastrzeżone.</p>
+</div></footer>
+
+<div class="modal" id="art-kosmetyki" role="dialog" aria-modal="true" aria-labelledby="art-t">
+<div class="modal-box">
+<button class="close" aria-label="Zamknij">×</button>
+<div class="meta">Case study · Warsztat diagnostyczny sprzedaży</div>
+<h2 id="art-t">Spadek sprzedaży o 25%: jak warsztat znajduje przyczynę, zanim zaczniesz wydawać na reklamy</h2>
+<p><b>Klient:</b> właścicielka firmy produkującej specjalistyczne kosmetyki do włosów (farby i pielęgnacja) z Warszawy. Firma sprzedaje przez media społecznościowe i własną stronę oraz pojawia się na targach fryzjerskich.</p>
+<h3>Problem</h3>
+<p>W ciągu trzech kwartałów sprzedaż spadła o 25%. Nowi klienci się nie pojawiali, a dotychczasowi składali coraz mniejsze zamówienia lub odchodzili. Właścicielka chciała stabilizacji i wyjścia poza sprzedaż wyłącznie internetową, ale nie wiedziała, gdzie zaczyna się przyczyna spadku.</p>
+<h3>Co ustaliliśmy na początku</h3>
+<p>Wstępna diagnoza wskazała, że problemem może nie być sam produkt ani cena, tylko słaby rozwój marki. Firma była mało widoczna tam, gdzie decydują się zakupy: w salonach fryzjerskich znanych z mediów i w komunikacji w social mediach.</p>
+<h3>Jak wyglądał warsztat</h3>
+<ul>
+<li>Badanie z działami marketingu, sprzedaży i produktu.</li>
+<li>Analiza wyników i wskazanie, gdzie dokładnie leży problem.</li>
+<li>Dobór instrumentów poprawy dopasowanych do firmy.</li>
+</ul>
+<h3>Co zaproponowaliśmy</h3>
+<ul>
+<li>Większy nacisk na marketing i promocję w mediach społecznościowych.</li>
+<li>Nowe współprace z rozpoznawalnymi salonami fryzjerskimi.</li>
+<li>Paczki PR z testerami wysyłane do wybranych salonów.</li>
+</ul>
+<h3>Wniosek</h3>
+<p>Zanim firma zainwestuje w kolejne kampanie, warto sprawdzić, skąd naprawdę bierze się spadek. Warsztat daje wyniki badań, jasną odpowiedź i plan działań, a po nim możliwość dalszej współpracy.</p>
+<div class="note">To scenariusz przykładowy oparty na typowej sytuacji klienta. Konkretne wyniki wdrożenia dodamy, gdy będą dostępne za zgodą klienta.</div>
+<p style="margin-top:24px"><a class="btn" href="#rezerwacja" data-close>Umów rozmowę o swojej firmie</a></p>
+</div>
+</div>
+
+<script>
+const RATE_H=600, RATE={diagnoza:1,marka:1.1,procesy:1.05};
+const $=id=>document.getElementById(id);
+const zl=n=>Math.round(n/50)*50;
+function calc(){
+  const o=+$('osoby').value,h=+$('godz').value,dn=+$('dni').value,t=$('typ').value;
+  $('osobyV').textContent=o;
+  const total=h*dn;
+  const p=zl(RATE_H*total*RATE[t]*(0.6+0.04*o));
+  $('cena').textContent=p.toLocaleString('pl-PL')+' zł';
+  $('podsum').textContent=dn+' '+(dn===1?'dzień':'dni')+' × '+h+' h = '+total+' h pracy, '+o+' osób';
+  $('widelki').textContent=zl(p*.9).toLocaleString('pl-PL')+' – '+zl(p*1.15).toLocaleString('pl-PL')+' zł';
+}
+['osoby','godz','dni','typ'].forEach(i=>$(i).addEventListener('input',calc));calc();
+document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{$('typ').value=a.dataset.pick;calc();}));
+
+const TOPICS={
+spadek:{kat:'Spadek sprzedaży',t:'Spada sprzedaż, ale nie wiadomo dlaczego. Od czego zacząć?',
+ lead:'Spadek sprzedaży to objaw, nie diagnoza. Za tym samym wykresem mogą stać zupełnie różne przyczyny, a każda wymaga innego działania.',
+ pyt:['Czy spadła liczba nowych klientów, czy wartość zamówień od dotychczasowych?','Czy problem dotyczy całej oferty, czy wybranych produktów?','Co zmieniło się w ostatnich kwartałach: rynek, konkurencja, komunikacja, obsługa?'],
+ ws:'Badamy problem razem z działami marketingu, sprzedaży i produktu, zestawiamy ich perspektywy i wskazujemy, gdzie dokładnie leży przyczyna. Dopiero wtedy dobieramy instrumenty poprawy.',
+ wn:'Zamiast wydawać budżet na kolejną kampanię „na ślepo”, najpierw ustalasz, co naprawdę poszło nie tak.'},
+odchodza:{kat:'Klienci nie wracają',t:'Klienci odchodzą lub rzadziej wracają. Dlaczego tak się dzieje?',
+ lead:'Utrata dotychczasowych klientów zwykle nie dzieje się nagle. Najczęściej poprzedzają ją drobne sygnały, których zespół nie widzi na co dzień.',
+ pyt:['Kiedy w relacji z klientem pojawia się moment rezygnacji?','Co klienci mówią o firmie, a co o niej myśli zespół?','Czy komunikacja po zakupie odpowiada na potrzeby klienta?'],
+ ws:'Zestawiamy opinie klientów z wiedzą pracowników i szukamy rozbieżności. Pokazują one, na którym etapie relacji firma traci klientów.',
+ wn:'Rozmowy z klientami potrafią ujawnić prawdziwe przyczyny rezygnacji. Czasem wystarcza prosta zmiana w komunikacji, żeby poprawić wyniki.'},
+nowi:{kat:'Nowi klienci',t:'Brakuje nowych klientów. Czy to problem reklamy, czy oferty?',
+ lead:'Brak nowych zapytań nie zawsze oznacza zły marketing. Czasem klienci nie rozumieją oferty albo nie wiedzą, że firma istnieje.',
+ pyt:['Kim jest klient, do którego naprawdę chcemy dotrzeć?','Gdzie ten klient szuka rozwiązań i czy tam jesteśmy?','Czy oferta jest zrozumiała w kilka sekund?'],
+ ws:'Wraz z zespołem sprawdzamy grupę docelową, kanały dotarcia i komunikat. Efektem jest lista konkretnych zmian, a nie ogólne wskazówki.',
+ wn:'Wiesz, czy trzeba poprawić ofertę, komunikację czy kanały dotarcia, zanim zainwestujesz w kolejne działania.'},
+marka:{kat:'Marka i widoczność',t:'Marka jest mało widoczna. Jak zacząć ją rozwijać?',
+ lead:'Dobry produkt nie sprzedaje się sam, jeśli marka jest mało rozpoznawalna tam, gdzie klienci podejmują decyzje o zakupie.',
+ pyt:['Gdzie nasi klienci poznają marki z naszej branży?','Jak wypadamy w social mediach na tle konkurencji?','Jakie wydarzenia, targi i media wspierają rozpoznawalność?'],
+ ws:'Analizujemy obecną komunikację i działania marketingowe, a potem planujemy rozwój marki, w tym działania w social mediach i promocję.',
+ wn:'Dostajesz plan wzmocnienia marki oparty na tym, co faktycznie działa w Twojej branży.'},
+procesy:{kat:'Procesy',t:'Firma wyrosła ze swoich procesów. Po czym to poznać?',
+ lead:'Rosnąca firma często pracuje według zasad, które sprawdzały się, gdy była mniejsza. Wtedy zespół traci czas, a klienci odczuwają chaos.',
+ pyt:['Które zadania wykonujemy ręcznie, choć można inaczej?','Gdzie zespoły czekają na siebie albo dublują pracę?','Co z tego odczuwa klient?'],
+ ws:'Mapujemy proces razem z osobami, które w nim pracują. Pokazujemy, gdzie traci się czas i wartość, i porządkujemy priorytety zmian.',
+ wn:'Mniej niepotrzebnej pracy i sprawniejsze procesy, które widać również po stronie klienta.'},
+wspolprace:{kat:'Współprace',t:'Chcę nowych współprac i partnerów. Jak je zaplanować?',
+ lead:'Dobre partnerstwa, na przykład z rozpoznawalnymi firmami z branży, mogą przyspieszyć rozwój marki szybciej niż samodzielne działania.',
+ pyt:['Kto jest naturalnym partnerem naszej marki?','Co możemy zaproponować w zamian za współpracę?','Jak sprawdzić, czy partnerstwo przynosi efekty?'],
+ ws:'Wspólnie wybieramy partnerów i formy współpracy, np. testery lub paczki PR dla wybranych podmiotów, oraz ustalamy, jak mierzyć rezultaty.',
+ wn:'Masz listę konkretnych kroków do nawiązania współprac i sposób oceny ich skuteczności.'}
+};
+function showTopic(){
+  const k=$('temat').value,a=$('topicArt'),e=$('topicEmpty');
+  if(!k){a.classList.remove('show');a.innerHTML='';e.style.display='block';return;}
+  const x=TOPICS[k];
+  a.innerHTML=`<div class="meta">${x.kat} · Artykuł</div><h3>${x.t}</h3><p>${x.lead}</p>
+  <h4>Pytania, które warto zadać</h4><ul>${x.pyt.map(q=>`<li>${q}</li>`).join('')}</ul>
+  <h4>Jak pracujemy nad tym na warsztacie</h4><p>${x.ws}</p>
+  <h4>Co z tego wynika</h4><p>${x.wn}</p>
+  <div class="topic-cta"><a class="link" href="#rezerwacja" data-topic="${x.kat}">Umów rozmowę na ten temat →</a></div>`;
+  a.classList.remove('show');void a.offsetWidth;a.classList.add('show');e.style.display='none';
+  a.querySelector('[data-topic]').addEventListener('click',ev=>{$('opis').value='Temat warsztatu: '+ev.currentTarget.dataset.topic;});
+}
+$('temat').addEventListener('change',showTopic);
+
+function openM(id){const m=$(id);m.classList.add('open');document.body.classList.add('lock');m.scrollTop=0;}
+function closeM(){document.querySelectorAll('.modal.open').forEach(m=>m.classList.remove('open'));document.body.classList.remove('lock');}
+document.querySelectorAll('[data-open]').forEach(c=>{
+  c.addEventListener('click',()=>openM(c.dataset.open));
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openM(c.dataset.open);}});
+});
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeM();}));
+document.querySelectorAll('.close,[data-close]').forEach(b=>b.addEventListener('click',closeM));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM();});
+
+const hours=['09:00','10:00','11:00','12:00','14:00','15:00','16:00'];
+const days=[];let d=new Date();
+while(days.length<10){d.setDate(d.getDate()+1);if(d.getDay()%6)days.push(new Date(d));}
+const fmt=x=>x.toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});
+let sel=null;
+days.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fmt(x);$('dzien').appendChild(o);});
+function draw(){
+  const i=+$('dzien').value;$('cal').innerHTML='';
+  hours.forEach((h,k)=>{
+    const s=document.createElement('div');s.className='slot';s.textContent=h;
+    if((i*3+k)%4===0){s.classList.add('taken');}
+    else s.onclick=()=>{sel={d:fmt(days[i]),h};document.querySelectorAll('.slot').forEach(e=>e.classList.remove('sel'));s.classList.add('sel');$('wybor').textContent='Wybrany termin: '+sel.d+', '+sel.h;};
+    $('cal').appendChild(s);
+  });
+  sel=null;$('wybor').textContent='Nie wybrano terminu.';
+}
+$('dzien').addEventListener('change',draw);draw();
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!sel){alert('Wybierz najpierw dzień i godzinę.');return;}
+  const body=`Imię i nazwisko: ${$('imie').value}\nE-mail: ${$('email').value}\nTelefon: ${$('tel').value}\nTermin: ${sel.d}, ${sel.h}\nWycena z kalkulatora: ${$('cena').textContent}\nOpis: ${$('opis').value}`;
+  $('msg').style.display='block';
+  location.href='mailto:kontakt@chudyewelina.pl?subject='+encodeURIComponent('Rezerwacja rozmowy')+'&body='+encodeURIComponent(body);
+});
+$('toBook').addEventListener('click',()=>{$('opis').value='Wycena z kalkulatora: '+$('cena').textContent+' ('+$('podsum').textContent+')';});
+$('rok').textContent=new Date().getFullYear();
+
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const els=document.querySelectorAll('section:not(.hero) .eyebrow, section:not(.hero) h2, .statement, .grid>.card, .steps li, .facts, .calc, .side, .picker, details, .quote');
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(el=>{const sib=[...el.parentNode.children].filter(c=>c.tagName===el.tagName);const i=sib.indexOf(el);el.style.transitionDelay=Math.min(i,4)*80+'ms';el.classList.add('reveal');io.observe(el);el.addEventListener('transitionend',function f(ev){if(ev.propertyName!=='opacity')return;el.classList.remove('reveal','in');el.style.transitionDelay='';el.removeEventListener('transitionend',f);});});
+}
+</script>
+</body>
+</html>
